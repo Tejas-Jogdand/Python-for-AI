@@ -1,0 +1,12 @@
+##Quick Python interview revision
+
+
+Question	                              Key point
+Is Python dynamically typed?	Yes, types are determined at runtime.
+Is Python strongly typed?	    Yes, it doesn't implicitly mix incompatible types.
+Difference between / and //?	Division vs floor division.
+Difference between == and is?	Value equality vs object identity.
+Why is indentation important?	Defines code blocks.
+What does range(5) return?	    A range representing 0 through 4.
+What does input() return?	    A string.
+What is type casting?	        Converting a value from one type to another.
