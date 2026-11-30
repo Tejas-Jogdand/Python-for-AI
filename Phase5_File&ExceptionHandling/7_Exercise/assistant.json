@@ -1,0 +1,9 @@
+{
+    "name": "ChatGpt",
+    "model": "gpt4o",
+    "capabilities": [
+        "Programming",
+        "Code explanation",
+        "Problem solving"
+    ]
+}

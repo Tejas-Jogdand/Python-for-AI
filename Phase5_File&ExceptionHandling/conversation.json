@@ -1,0 +1,10 @@
+[
+    {
+        "role": "user",
+        "content": "What is GenAI?"
+    },
+    {
+        "role": "assistant",
+        "content": "GenAI refers to Generative AI."
+    }
+]
