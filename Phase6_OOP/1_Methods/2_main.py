@@ -10,7 +10,7 @@ class AIAssistant:
 assistant1 = AIAssistant("Tejas AI", "Model A")
 assistant2 = AIAssistant("Research AI", "Model B")
 
-print(assistant1.name)
+print(type(assistant1.name))
 print(assistant2.name)
 
 print(assistant1.provider)
