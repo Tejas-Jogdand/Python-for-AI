@@ -4,25 +4,28 @@ class AIAssistant:
     def __init__(self, name:str, model:str) -> None:
         self.name = name
         self.model = model
-        self.__conversation_history:list[dict[str,str]] = []
+        self._conversation_history:list[dict[str,str]] = []
 
 
     def add_message(self, role:str, content:str) -> None:
-        self.__conversation_history.append({
+        self._conversation_history.append({
             "role":role,
             "content":content
             })
         return None 
 
     def get_history(self) -> list[dict[str,str]]:
-        return self.__conversation_history
+        return [message.copy() for message in self._conversation_history]
     
     def reset(self) -> None:
-        self.__conversation_history.clear()
+        self._conversation_history.clear()
         return None
 
     def get_info(self) -> dict[str, str]:
-        return {self.name,self.model}
+        return {
+            "name":self.name,
+            "model":self.model
+            }
 
 
 assistant = AIAssistant("Chatgpt", "gpt4o")
