@@ -1,0 +1,21 @@
+# Why do libraries use callable objects?
+# Because they can combine:
+# - State (variables stored inside the object).
+# - Configuration.
+# - Behaviour (methods).
+# - Function-like execution through __call__().
+
+class Multiplier:
+
+    def __init__(self, factor):
+        self.factor = factor
+
+    def __call__(self, number):
+        return number * self.factor
+
+
+double = Multiplier(2)
+triple = Multiplier(3)
+
+print(double(5))  # 10
+print(triple(5))  # 15
